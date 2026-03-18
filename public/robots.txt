@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /_next/
+Disallow: /api/
+
+Sitemap: https://esdhomerenovations.com/sitemap.xml
+
+# E.S.D. Home Renovations
+# Southeast Michigan Home Renovation Services
+# Kitchen Remodeling | Bathroom Remodeling | Basement Finishing
+# Flooring | Tiling | Painting | Cosmetic Repair
